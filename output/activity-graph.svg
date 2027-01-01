@@ -17,8 +17,8 @@
   <text x="38" y="133.0" class="muted" text-anchor="end">574</text>
   <line x1="46" y1="60.0" x2="796" y2="60.0" stroke="#e3e6ea" stroke-width="1" stroke-dasharray="3,3" />
   <text x="38" y="64.0" class="muted" text-anchor="end">1148</text>
-  <polygon points="46,198 46.0,187.7 114.2,182.5 182.4,181.4 250.5,186.6 318.7,163.1 386.9,160.3 455.1,135.4 523.3,97.1 591.5,60.0 659.6,155.0 727.8,77.7 796.0,197.8 796,198" fill="url(#areaGrad)" />
-  <polyline points="46.0,187.7 114.2,182.5 182.4,181.4 250.5,186.6 318.7,163.1 386.9,160.3 455.1,135.4 523.3,97.1 591.5,60.0 659.6,155.0 727.8,77.7 796.0,197.8" fill="none" stroke="#764ba2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+  <polygon points="46,198 46.0,187.7 114.2,182.5 182.4,181.4 250.5,186.6 318.7,163.1 386.9,160.3 455.1,135.4 523.3,97.1 591.5,60.0 659.6,155.0 727.8,77.7 796.0,195.8 796,198" fill="url(#areaGrad)" />
+  <polyline points="46.0,187.7 114.2,182.5 182.4,181.4 250.5,186.6 318.7,163.1 386.9,160.3 455.1,135.4 523.3,97.1 591.5,60.0 659.6,155.0 727.8,77.7 796.0,195.8" fill="none" stroke="#764ba2" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
   <circle cx="591.5" cy="60.0" r="4" fill="#764ba2" />
   <circle cx="591.5" cy="60.0" r="8" fill="#764ba2" fill-opacity="0.25" />
   <text x="46.0" y="216" class="muted" text-anchor="middle">Feb</text>
@@ -33,5 +33,5 @@
   <text x="659.6" y="216" class="muted" text-anchor="middle">Nov</text>
   <text x="727.8" y="216" class="muted" text-anchor="middle">Dec</text>
   <text x="796.0" y="216" class="muted" text-anchor="middle">Jan</text>
-  <text x="796" y="34" class="muted" text-anchor="end">Monthly contributions (4,921 in the last 12 months)</text>
+  <text x="796" y="34" class="muted" text-anchor="end">Monthly contributions (4,937 in the last 12 months)</text>
 </svg>
